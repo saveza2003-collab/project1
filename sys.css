@@ -1,0 +1,168 @@
+/* รีเซ็ตค่าเริ่มต้น */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #F5F5F5; /* เทาอ่อนเป็นพื้นหลัง */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    background-color: #FFFFFF; /* ขาว */
+    padding: 0 40px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: #D32F2F; /* แดงเข้ม */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #D32F2F;
+    font-size: 16px;
+    font-weight: 400;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background-color: #D32F2F;
+    left: 0;
+    bottom: -8px;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+.nav-links a:hover {
+    color: #FFFFFF;
+    background-color: #D32F2F;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.cta-button a {
+    text-decoration: none;
+    background-color: #D32F2F;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button a:hover {
+    background-color: #B71C1C; /* แดงเข้มขึ้น */
+}
+
+/* Header */
+header {
+    background-color: #D32F2F; /* แดงเข้ม */
+    color: #FFFFFF;
+    text-align: center;
+    padding: 80px 40px 40px; /* ปรับ padding เพื่อให้มีที่ว่างจาก Nav */
+    position: relative;
+}
+
+.header-logo {
+    width: 80px;
+    position: absolute;
+    left: 20px;
+    top: 70px; /* ปรับให้อยู่ใต้ Nav */
+}
+
+/* Main Content - Table */
+main {
+    padding: 20px;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+th, td {
+    border: 1px solid #E0E0E0; /* เทาอ่อน */
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #D32F2F; /* แดงเข้ม */
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+td img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #D32F2F; /* แดงเข้ม */
+    color: #FFFFFF;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+    .nav-links {
+        margin: 20px 0;
+    }
+    .cta-button {
+        margin-bottom: 10px;
+    }
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+    .header-logo {
+        top: 120px; /* ปรับตำแหน่งเมื่อ Nav ขยาย */
+    }
+}
